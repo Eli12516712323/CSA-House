@@ -89,6 +89,13 @@ public class House
     */
     public int printShowingSchedule(int startHour, int endHour, int showingMinutes)
     {
-        
+        int showCount = 0;
+        int startMinute = startHour*60;
+        int endMinute =endHour*60;
+        while (showingMinutes+startMinute<=endMinute)
+            {
+                
+            }
+            
     }
 }
