@@ -1,10 +1,10 @@
 public class House
 {
     //create 4 instance variables (one String, one boolean, two integers)
-    Private String address;
-    Private boolean forSale;
-    Private int bedrooms;
-    Private int sqFeet;
+    private String address;
+    private boolean forSale;
+    private int bedrooms;
+    private int sqFeet;
 
     //create a default constructor
     public House()
@@ -51,7 +51,7 @@ public class House
         address = houseAddress;
     }
 
-    public void setForSale(boolean houseForSale)
+    public void setforSale(boolean houseForSale)
     {
         forSale = houseForSale;
     }
@@ -61,7 +61,7 @@ public class House
         bedrooms = houseBedrooms;
     }
 
-    public void setSqFeet(int houseSqFeet)
+    public void setsqFeet(int houseSqFeet)
     {
         sqFeet = houseSqFeet;
     }
@@ -90,14 +90,29 @@ public class House
     public int printShowingSchedule(int startHour, int endHour, int showingMinutes)
     {
         int showCount = 0;
-        int startMinute = startHour*60;
         int endMinute =endHour*60;
+        int currentMinute = startHour*60;
+        
+        if (currentMinute>=endMinute)
+        {
+            return showCount;
+        }
+        
         while (showingMinutes+startMinute<=endMinute)
             {
-                int hour = totalMinutes/60
-
-                return 
+                int hour = currentMinute/60;
+                int minute = currentMinute%60;
+                if (minute<10)
+                {
+                    System.out.println((hour)+":0"+(minute));
+                }
+                else
+                {
+                    System.out.println((hour)+":"+(minute));
+                }
+                showCount++;
+                currentMinute+=showingMinutes;
             }
-            return showCount
+            return showCount;
     }
 }

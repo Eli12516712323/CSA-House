@@ -14,13 +14,13 @@ public class HouseRunner
         House houseTwo = new House("712 that one street that is a street", true, 3, 3520);
         House houseThree = new House("5671 that other street", false, 4, 4295);
         //compare two houses to each other and print the result
-        System.out.println(houseOne.equals(housTwo));
+        System.out.println(houseOne.equals(houseTwo));
         //print one of the houses' instance variables
         System.out.println(houseOne.getBedrooms());
         //change an instance variable for one of the houses
         houseTwo.setSqFeet(10000000);
         //print one of the houses' descriptions
-        System.out.println(houseTwo.toString());
+        System.out.println(houseThree.toString());
 
 
     }
