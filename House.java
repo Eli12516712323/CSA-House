@@ -94,8 +94,10 @@ public class House
         int endMinute =endHour*60;
         while (showingMinutes+startMinute<=endMinute)
             {
-                
+                int hour = totalMinutes/60
+
+                return 
             }
-            
+            return showCount
     }
 }
